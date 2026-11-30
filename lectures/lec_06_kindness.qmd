@@ -41,20 +41,20 @@ Today we look back at the five ideas of this course, add a sixth one, computatio
 
 | Situation | Idea |
 |:----------|:-----|
-| You view apartments and must say yes or no on the spot. | [**Optimal stopping:** Look first. Then leap.]{.fragment fragment-index=1} |
-| [Your favorite restaurant, or the new one around the corner?]{.fragment fragment-index=2} | [**Explore and exploit:** Explore early. Exploit late.]{.fragment fragment-index=3} |
-| [Your desk is full. Which book goes back on the shelf?]{.fragment fragment-index=4} | [**Caching:** What you used last, you'll need next.]{.fragment fragment-index=5} |
-| [Ten tasks, one day. Where do you start?]{.fragment fragment-index=6} | [**Scheduling:** First choose your goal. Then choose your order.]{.fragment fragment-index=7} |
-| [Will the project be finished on time?]{.fragment fragment-index=8} | [**Randomness:** When you can't calculate it, simulate it.]{.fragment fragment-index=9} |
+| You sell a used company van. Each offer is only valid today: accept it or wait for a better one? | [**Optimal stopping:** Look first. Then leap.]{.fragment fragment-index=1} |
+| [Your long-time supplier is reliable. A new one promises better prices. Who gets the next order?]{.fragment fragment-index=2} | [**Explore and exploit:** Explore early. Exploit late.]{.fragment fragment-index=3} |
+| [The pick area next to the dispatch is full. Which products stay, which go to the back?]{.fragment fragment-index=4} | [**Caching:** What you used last, you'll need next.]{.fragment fragment-index=5} |
+| [Ten customer orders, one machine. Which one do you produce first?]{.fragment fragment-index=6} | [**Scheduling:** First choose your goal. Then choose your order.]{.fragment fragment-index=7} |
+| [The plan says 21 days. The customer wants a firm date. How sure can you be?]{.fragment fragment-index=8} | [**Randomness:** When you can't calculate it, simulate it.]{.fragment fragment-index=9} |
 
 ::: {.notes}
 Answer, row by row:
 
-1. Optimal stopping: look at the first 37% without committing, then take the first apartment that beats them all.
-2. Explore and exploit: if we have just moved to the city, we try the new one; if we leave soon, we go to our favorite.
-3. Caching: the book we used longest ago goes back on the shelf, the ones we used last stay on the desk.
-4. Scheduling: first we decide what we want, for example as few late tasks as possible, then the order follows from that goal.
-5. Randomness: we simulate the project many times and get a range instead of a single guess.
+1. Optimal stopping: we look at the first 37% of offers without accepting any, then we take the first offer that beats them all.
+2. Explore and exploit: while we have time, we explore the new supplier with a small order; when time is short, we exploit the reliable one.
+3. Caching: the products picked last stay near the dispatch, the ones not picked for the longest time go to the back.
+4. Scheduling: first we choose the goal, for example the fewest late orders or the shortest average wait, then the order follows from that goal.
+5. Randomness: we simulate the project many times, then we give the customer a date we hit in, say, 90% of the runs instead of the plan value.
 
 We can say: five different situations, five ideas, and each of them fits into one short sentence.
 :::
