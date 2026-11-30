@@ -773,6 +773,19 @@ body.entries #quarto-document-content {
   opacity: .7;
 }
 
+// Message boxes (lec_06): short messages side by side, readable from the back
+.reveal .message-box {
+  background: var(--sky-200);
+  color: var(--ink);
+  border-radius: var(--r-sm);
+  padding: .7em .9em;
+  margin-bottom: .6em;
+  line-height: 1.35;
+}
+.reveal .message-box p:last-child {
+  margin-bottom: 0;
+}
+
 // Tables --------------------------------------------------------------
 .reveal table {
   font-family: "Inter", system-ui, sans-serif;
@@ -919,6 +932,10 @@ html.reveal-print .reveal .r-fit-text {
 .reveal .lecture-summary {
   margin-bottom: 1em;
 }
+// Statement as a block of short lines (lec_06 "I'm flexible"): space before the next element
+.reveal div.statement {
+  margin-bottom: .5em;
+}
 .reveal .lecture-why p {
   font-size: .85em;
   line-height: 1.5;
@@ -1008,6 +1025,22 @@ html.reveal-print .reveal .r-fit-text {
 #quarto-document-content .errors {
   color: $brand-accent-red;
   font-weight: 600;
+}
+#quarto-document-content .message-box {
+  background: var(--sky-100);
+  color: var(--ink);
+  border-radius: var(--r-sm);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-3);
+}
+#quarto-document-content .message-box p:last-child {
+  margin-bottom: 0;
+}
+#quarto-document-content .columns:has(> .column > .message-box) {
+  gap: var(--space-3);
+}
+#quarto-document-content div.statement {
+  margin-bottom: var(--space-3);
 }
 /* Photo credits (::: footer blocks on image slides) as meta text */
 #quarto-document-content div.footer {

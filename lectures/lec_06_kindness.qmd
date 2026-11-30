@@ -10,170 +10,156 @@ format:
 ## Today in one sentence {.lecture-opening}
 
 ::: {.lecture-summary}
-[The best algorithms don't just solve a problem, they make life easier and fairer for the people affected.]{.statement}
+[The best algorithms don't just solve a problem, they make life easier for the people around us.]{.statement}
 :::
 
 ::: {.lecture-why}
 [Why it matters]{.eyebrow}
 
-"When works for you?" sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.
+"When works for you?" sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.
+:::
+
+::: {.notes}
+Timing: the lecture takes at most 15 minutes, then the final presentations start. Part 1 about four minutes, part 2 about seven minutes, part 3 about two minutes, closing about two minutes.
+
+Today we look back at the five ideas of this course, add a sixth one, computational kindness, and see where to go from here.
 :::
 
 ## Roadmap {.lecture-opening}
 
 ::: {.roadmap}
 1. [Looking back: five ideas for better decisions]{.roadmap-item .future}
-2. [Computational kindness: easy and fair for others]{.roadmap-item .future}
+2. [Computational kindness: make it easy for others]{.roadmap-item .future}
 3. [Looking ahead: where to go from here]{.roadmap-item .future}
 :::
 
 # [Looking back: five ideas for better decisions]{.flow} {.title visibility="hidden"}
 
-## Five ideas from this course
+## Which idea helps here?
 
-- **Optimal stopping:** [when to stop looking]{.highlight}
-- **Explore and exploit:** [balance]{.highlight} the new and the known
-- **Caching:** keep what you use close, [let go of the rest]{.highlight}
-- **Scheduling:** your goal decides [your order]{.highlight}
-- **Randomness:** simulate what you [can't calculate]{.highlight}
+[Question:]{.question} **Which idea from this course helps?**
+
+| Situation | Idea |
+|:----------|:-----|
+| You view apartments and must say yes or no on the spot. | [**Optimal stopping:** Look first. Then leap.]{.fragment fragment-index=1} |
+| [Your favorite restaurant, or the new one around the corner?]{.fragment fragment-index=2} | [**Explore and exploit:** Explore early. Exploit late.]{.fragment fragment-index=3} |
+| [Your desk is full. Which book goes back on the shelf?]{.fragment fragment-index=4} | [**Caching:** What you used last, you'll need next.]{.fragment fragment-index=5} |
+| [Ten tasks, one day. Where do you start?]{.fragment fragment-index=6} | [**Scheduling:** First choose your goal. Then choose your order.]{.fragment fragment-index=7} |
+| [Will the project be finished on time?]{.fragment fragment-index=8} | [**Randomness:** When you can't calculate it, simulate it.]{.fragment fragment-index=9} |
 
 ::: {.notes}
-Today we add a sixth idea, computational kindness: reducing the burden for others and designing fair algorithms.
+Answer, row by row:
+
+1. Optimal stopping: look at the first 37% without committing, then take the first apartment that beats them all.
+2. Explore and exploit: if we have just moved to the city, we try the new one; if we leave soon, we go to our favorite.
+3. Caching: the book we used longest ago goes back on the shelf, the ones we used last stay on the desk.
+4. Scheduling: first we decide what we want, for example as few late tasks as possible, then the order follows from that goal.
+5. Randomness: we simulate the project many times and get a range instead of a single guess.
+
+We can say: five different situations, five ideas, and each of them fits into one short sentence.
 :::
 
-## Looking back: five ideas for better decisions {.section-covered}
-
-::: {.section-covered}
-[What we covered]{.eyebrow}
-
-[Optimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.]{.statement}
-:::
-
-# [Computational kindness: easy and fair for others]{.flow} {.title visibility="hidden"}
+# [Computational kindness: make it easy for others]{.flow} {.title visibility="hidden"}
 
 ## Roadmap {.section-roadmap}
 
 ::: {.roadmap}
 1. [Looking back: five ideas for better decisions]{.roadmap-item .done}
-2. [Computational kindness: easy and fair for others]{.roadmap-item .current}
+2. [Computational kindness: make it easy for others]{.roadmap-item .current}
 3. [Looking ahead: where to go from here]{.roadmap-item .future}
 :::
 
+## Which message would you rather get?
 
-## [Computational Kindness]{.invert-font} {background-color="#000000" background-image="../images/bg/lec06-kindness.jpg" background-size="cover" background-position="center"}
-
-. . .
-
-[[Question:]{.highlight} **An idea what that is?**]{.invert-font}
-
-. . .
-
-::: {.invert-font}
-
-- Idea of introducing [empathy in algorithms]{.highlight}
-- **Consider human cognitive load and limitations**
-- Making choices that **reduce mental burden** for others
-- Creating systems that are **easy to understand and interact**
+::: {.columns}
+::: {.column width="50%"}
+::: {.message-box}
+**A:** "Let's meet next week. When works for you?"
+:::
 :::
 
-::: {.footer}
+::: {.column width="50%"}
+::: {.message-box}
+**B:** "Can you do Tuesday at 1\ pm or Thursday at 10\ am?"
+:::
+:::
 :::
 
+[Question:]{.question} **Which one, and why?**
 
-## Propose two slots instead of asking "when are you free?"
-
-- [Propose specific times!]{.highlight}
-- Don't ask "when are you free?"
-- **Reduces** cognitive load for others
-- **Transforms** an open-ended problem
-
-. . .
-
-::: {.callout-important}
-**Now a simple yes/no decision!**
+::: {.incremental}
+- A sounds polite, but it hands the work to you
+- B does the thinking for you: you only have to say yes or no
+- The authors of our book tried it: people said yes more often to a concrete slot than to "a convenient time this week"[^kindness]
 :::
 
-## Say what you prefer
-
-- [Be explicit rather than implicit]{.highlight}
-- Provide **clear** options instead
-- **Avoid** open-ended questions
-- State your **preferences**
-
-. . .
-
-::: {.callout-important}
-**Avoid** deferring → "I'm fine with [whatever]{.highlight}"!
-:::
-
-## "I'm free whenever" is not helpful
-
-- "I'm free whenever" [seems helpful]{.highlight}
-- [But it is not!]{.highlight}
-
-. . .
-
-- Forces others to **consider all possibilities**
-- **Increases** cognitive load
-- Makes decision-making **more complex**
-
-## Four principles of computational kindness
-
-1. **Reduce Options**: Fewer choices lead to [better decisions]{.highlight}
-2. **Be Explicit**: Clear constraints [help]{.highlight} others decide
-3. **Consider Cognitive Load**: Design interactions minimizing [mental effort]{.highlight} for others
-4. **Make Decisions**: [Taking responsibility]{.highlight} can be kind
-
-## Biased data leads to biased decisions
-
-- Algorithms increasingly decide **about people**: credit, job ads, CV screening
-- They learn from **historical data**, including its [biases]{.highlight}
-- Amazon dropped a CV-screening tool that downgraded CVs mentioning "women's"[^amazon]
-
-. . .
-
-Kindness also means thinking about the **people affected** by our algorithms.
-
-[^amazon]: Dastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters, 10 October 2018.
-
-## Where bias comes from
-
-- **Data:** some groups are missing ([selection bias]{.highlight}, Lecture V)
-- **Objective:** optimizing only speed or profit ignores who bears the errors
-- **Feedback loops:** decisions shape the next data[^loops]
-
-. . .
-
-Fairness is a design decision: **test** outcomes for groups, **explain** decisions, keep a **human** in the loop.
+[^kindness]: Christian & Griffiths (2016), Conclusion.
 
 ::: {.notes}
-Feedback loops: decisions shape the next data, for example more checks where we already checked a lot, so the data confirms the earlier decision. Fairness is a design decision: test outcomes for different groups, explain decisions, and keep a human in the loop.
+Answer: B. With A, we have to look at our whole week, guess what suits the other person and suggest something ourselves. With B, we only check two slots and answer yes or no.
+
+We can say: B is not less polite than A, it is kinder, because it takes the hard part of the decision away from the other person.
 :::
 
-[^loops]: Ensign, D. et al. (2018). Runaway feedback loops in predictive policing. Proceedings of Machine Learning Research, 81, 160–171.
+## "I'm flexible"
 
-## Three questions before you deploy an algorithm
+::: {.statement}
+| "I'm flexible."
+| "Whatever you like."
+| "Anything is fine."
+:::
 
-[Question:]{.question} **Before you deploy an algorithm, ask:**
+[Question:]{.question} **What is the problem with these answers?**
 
-- Who is affected, and who is **missing** in the data?
-- Can a person **understand and contest** the decision?
-- Does it **reduce or add burden** for the people involved?
+::: {.incremental}
+- They push the thinking back to the other person
+- Kinder: say what you prefer, or at least rule something out
+- In a group: everyone crosses out their least favorite option
+:::
 
-## Your turn: be kind in three situations
+::: {.fragment}
+This is **computational kindness**: make the problem easy for the other person.
+:::
 
-[Think about it:]{.highlight} **How could you apply computational kindness here?**
+::: {.notes}
+Answer: They sound generous, but they leave the whole problem with the other person, who now has to guess what we would like. Saying what we prefer, or at least what we do not want, makes the problem smaller.
 
-- Planning a **group dinner** with friends
-- Asking your professor for **thesis feedback**
-- Coordinating a **team project** at work
+We can say: "I'm flexible" feels polite, but often the kindest thing is to make a clear proposal.
+:::
 
-## Computational kindness: easy and fair for others {.section-covered}
+## Kindness can be built in
 
-::: {.section-covered}
-[What we covered]{.eyebrow}
+Some designs take the decision away:
 
-[Good algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.]{.statement}
+- **A parking garage as a spiral:** one way up, take the first free space. No searching, no deciding.
+- **A display at the bus stop:** "next bus in 10 minutes". You decide once, instead of wondering every minute.
+
+::: {.fragment}
+Computational kindness is also a design principle.[^design]
+:::
+
+[^design]: Christian & Griffiths (2016), Conclusion.
+
+::: {.notes}
+Remember Lecture I: looking for a parking space is an optimal stopping problem. Do we take this space or hope for a better one closer to the entrance? In a spiral garage, this problem does not even come up: there is only one way, and the first free space is the right one.
+
+We can say: the kindest design is often the one where nobody has to make a hard decision at all.
+:::
+
+## Kindness in real life
+
+- **You:** propose two options and a deadline: "If I don't hear from you by Friday, I'll book the first one."
+- **Companies:** a delivery window instead of "sometime tomorrow"
+- **Companies:** live tracking, so customers don't have to keep checking
+
+::: {.fragment}
+Good service is often just computational kindness.
+:::
+
+::: {.notes}
+A deadline with a default is kind: the other person can still say no, but if they do nothing, the problem is solved anyway. A delivery window lets customers plan their day. Live tracking saves them from checking again and again.
+
+We can say: many things we call good service simply take thinking off the customer's plate.
 :::
 
 # [Looking ahead: where to go from here]{.flow} {.title visibility="hidden"}
@@ -182,98 +168,41 @@ Feedback loops: decisions shape the next data, for example more checks where we 
 
 ::: {.roadmap}
 1. [Looking back: five ideas for better decisions]{.roadmap-item .done}
-2. [Computational kindness: easy and fair for others]{.roadmap-item .done}
+2. [Computational kindness: make it easy for others]{.roadmap-item .done}
 3. [Looking ahead: where to go from here]{.roadmap-item .current}
 :::
 
-## [How to continue learning?]{.invert-font} {background-color="#000000" background-image="../images/bg/lec06-learning.jpg" background-size="cover" background-position="center"}
+## Six more ideas in the book
 
-::: {.invert-font}
+| Idea | Everyday question |
+|:-----|:------------------|
+| Sorting | Is it worth tidying up? |
+| Bayes's rule | How long will this still last? |
+| Overfitting | When is thinking less better? |
+| Relaxation | What if I ignore one rule for a moment? |
+| Networking | How often should I try again? |
+| Game theory | What will the others do? |
 
-- We have covered **a lot of topics**
-- But there are **many more** to explore!
+Each one has its own chapter.[^more]
 
+[^more]: Christian & Griffiths (2016), chapters 3, 6, 7, 8, 10 and 11.
+
+::: {.notes}
+We did not have time for these six ideas, but each of them has its own chapter in the book. Sorting: often searching a messy pile is cheaper than keeping everything sorted. Bayes's rule: we predict from what we already know. Overfitting: sometimes a simpler plan works better. Relaxation: solve an easier version of the problem first. Networking: wait longer after each failed try. Game theory: our best choice depends on what the others choose.
+
+We can say: if one of these questions sounds interesting, the chapter is a good place to continue.
 :::
-
-## Bayes' rule: update your beliefs with new evidence
-
-- Fundamental theorem in probability theory
-- Updates probability of hypothesis based on [new evidence]{.highlight}
-- Used in **statistics, machine learning, and decision-making**
-
-. . .
-
-::: {.callout-important}
-Helps make **informed predictions and decisions** under uncertainty in the real world!
-:::
-
-## Overfitting: a model that learned the past too well
-
-- Occurs when a model [learns the training data too well]{.highlight}
-- **Captures noise and outliers** rather than pattern
-- Results in **poor generalization to new data**
-
-. . .
-
-::: {.callout-important}
-Several ways to counter overfitting, e.g. cross-validation.
-:::
-
-## Game theory: decisions when others decide too
-
-- Strategic interactions among [rational decision-makers]{.highlight}
-- Analyzes situations with **multiple agents** and their strategies
-
-. . .
-
-::: {.callout-important}
-**Many applications** in economics, politics, and biology!
-:::
-
-## Networking: how information travels
-
-- Study of **information exchange** over networks
-- Includes [understanding protocols and data transmission]{.highlight}
-- Optimizes **network resources**
-
-. . .
-
-::: {.callout-important}
-**Important** in computer networks, the internet and social life!
-:::
-
-## Relaxation: solve an easier version first
-
-- Simplifies [complex problems]{.highlight} to make them more tractable
-- Involves **relaxing certain constraints**
-- Provides insights or **approximate** solutions
 
 ## Keep programming
 
-- The best way to keep learning is to [keep programming]{.highlight}
-- In your studies, in your thesis, in your job
-- **There are many interesting topics to explore!**
+- The best way to keep learning is to keep programming
+- In your studies, your thesis, your job
+- **[Advent of Code](https://adventofcode.com/):** twelve small programming puzzles, one per day from 1 to 12 December, free of charge
+
+It is running right now.
 
 ::: {.notes}
-Potentially you will continue programming during your studies. Coding in your thesis is another great way to improve. Try to find a way to apply programming in your work.
-:::
-
-## Advent of Code: a puzzle a day in December
-
-- [Advent of Code](https://adventofcode.com/) is a fun way to keep programming
-- Here you can solve programming puzzles during Advent
-- It is **completely free** and ad-free and starts each year at 01.12.
-
-<center>
-<img src="../images/gif/lec06-first.gif" width="280" height="280" alt="">
-</center>
-
-## Looking ahead: where to go from here {.section-covered}
-
-::: {.section-covered}
-[What we covered]{.eyebrow}
-
-[Many more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming.]{.statement}
+Programming is like a language: we only keep it if we use it. Look for small tasks in your studies, your thesis or your job that a short script could do for you. Advent of Code is a good start: the puzzles begin easy and get harder each day.
 :::
 
 ## What we covered {.lecture-closing}
@@ -286,15 +215,15 @@ Optimal stopping, explore and exploit, caching, scheduling and randomness give y
 :::
 
 ::: {.covered-item}
-[Computational kindness: easy and fair for others]{.eyebrow}
+[Computational kindness: make it easy for others]{.eyebrow}
 
-Good algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.
+Good decisions save effort. The kindest ones save effort for others.
 :::
 
 ::: {.covered-item}
 [Looking ahead: where to go from here]{.eyebrow}
 
-Many more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming.
+The book has six more ideas, and the best way to keep learning is to keep programming.
 :::
 
 :::
@@ -302,7 +231,7 @@ Many more ideas from computer science help in everyday life, and the best way to
 ## Why it matters {.lecture-closing}
 
 ::: {.lecture-why .closing}
-"When works for you?" sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.
+"When works for you?" sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.
 :::
 
 ## {.loud-slide .lecture-key}
@@ -314,18 +243,26 @@ Make it easy for others.
 ## That's it for the lecture series!
 
 - We have covered the basics of Python and six ideas for better decisions
-- If you have questions or feedback, [please let me know!]{.highlight}
+- Thank you for a great course
 - All the best for your studies and your career!
 
 ::: {.notes}
-I hope you enjoyed the lecture and found it helpful.
+Thank you all for your work and your questions during the course.
 :::
 
-## {background-color="#000000"}
+## Now it's your turn: final projects
 
-<center>
-<img src="../images/gif/lec06-second.gif" width="480" height="355" alt="">
-</center>
+**5 minutes per team**
+
+1. The problem, on one slide
+2. Live demo
+3. One thing that worked well with AI, one that didn't
+
+While one team presents, the next team gets ready.
+
+::: {.notes}
+We keep the time strictly, so that every team gets the same chance. The next team connects its laptop while the previous one answers questions.
+:::
 
 {{< include ../include/lecture_literature_start.qmd >}}
 
