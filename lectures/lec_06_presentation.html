@@ -32,7 +32,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-cd857945b6b9214a254d02db4c0d922e.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-f809f4ff76ea6d8051b3a50c3fb5bb7e.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -148,36 +148,15 @@ Dr.&nbsp;Nils Roemer, External Lecturer
 <section id="today-in-one-sentence" class="slide level2 lecture-opening">
 <h2>Today in one sentence</h2>
 <div class="lecture-summary">
-<p><span class="statement">The best algorithms don’t just solve a problem, they make life easier and fairer for the people affected.</span></p>
+<p><span class="statement">The best algorithms don’t just solve a problem, they make life easier for the people around us.</span></p>
 </div>
 <div class="lecture-why">
 <p><span class="eyebrow">Why it matters</span></p>
-<p>“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.</p>
+<p>“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.</p>
 </div>
-</section>
-<section id="roadmap" class="slide level2 lecture-opening">
-<h2>Roadmap</h2>
-<div class="roadmap">
-<ol type="1">
-<li><span class="roadmap-item future">Looking back: five ideas for better decisions</span></li>
-<li><span class="roadmap-item future">Computational kindness: easy and fair for others</span></li>
-<li><span class="roadmap-item future">Looking ahead: where to go from here</span></li>
-</ol>
-</div>
-</section>
-<section>
-
-<section id="five-ideas-from-this-course" class="slide level2">
-<h2>Five ideas from this course</h2>
-<ul>
-<li><strong>Optimal stopping:</strong> <span class="highlight">when to stop looking</span></li>
-<li><strong>Explore and exploit:</strong> <span class="highlight">balance</span> the new and the known</li>
-<li><strong>Caching:</strong> keep what you use close, <span class="highlight">let go of the rest</span></li>
-<li><strong>Scheduling:</strong> your goal decides <span class="highlight">your order</span></li>
-<li><strong>Randomness:</strong> simulate what you <span class="highlight">can’t calculate</span></li>
-</ul>
 <aside class="notes">
-<p>Today we add a sixth idea, computational kindness: reducing the burden for others and designing fair algorithms.</p>
+<p>Timing: the lecture takes at most 15 minutes, then the final presentations start. Part 1 about four minutes, part 2 about seven minutes, part 3 about two minutes, closing about two minutes.</p>
+<p>Today we look back at the five ideas of this course, add a sixth one, computational kindness, and see where to go from here.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -190,12 +169,76 @@ Dr.&nbsp;Nils Roemer, External Lecturer
           display:block!important;
       }</style></aside>
 </section>
-<section id="looking-back-five-ideas-for-better-decisions-1" class="slide level2 section-covered">
-<h2>Looking back: five ideas for better decisions</h2>
-<div class="section-covered">
-<p><span class="eyebrow">What we covered</span></p>
-<p><span class="statement">Optimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.</span></p>
+<section id="roadmap" class="slide level2 lecture-opening">
+<h2>Roadmap</h2>
+<div class="roadmap">
+<ol type="1">
+<li><span class="roadmap-item future">Looking back: five ideas for better decisions</span></li>
+<li><span class="roadmap-item future">Computational kindness: make it easy for others</span></li>
+<li><span class="roadmap-item future">Looking ahead: where to go from here</span></li>
+</ol>
 </div>
+</section>
+<section>
+
+<section id="which-idea-helps-here" class="slide level2">
+<h2>Which idea helps here?</h2>
+<p><span class="question">Question:</span> <strong>Which idea from this course helps?</strong></p>
+<table class="caption-top">
+<colgroup>
+<col style="width: 64%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Situation</th>
+<th style="text-align: left;">Idea</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">You sell a used company van. Each offer is only valid today: accept it or wait for a better one?</td>
+<td style="text-align: left;"><span class="fragment" data-fragment-index="1"><strong>Optimal stopping:</strong> Look first. Then leap.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="fragment" data-fragment-index="2">Your long-time supplier is reliable. A new one promises better prices. Who gets the next order?</span></td>
+<td style="text-align: left;"><span class="fragment" data-fragment-index="3"><strong>Explore and exploit:</strong> Explore early. Exploit late.</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="fragment" data-fragment-index="4">The pick area next to the dispatch is full. Which products stay, which go to the back?</span></td>
+<td style="text-align: left;"><span class="fragment" data-fragment-index="5"><strong>Caching:</strong> What you used last, you’ll need next.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="fragment" data-fragment-index="6">Ten customer orders, one machine. Which one do you produce first?</span></td>
+<td style="text-align: left;"><span class="fragment" data-fragment-index="7"><strong>Scheduling:</strong> First choose your goal. Then choose your order.</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="fragment" data-fragment-index="8">The plan says 21 days. The customer wants a firm date. How sure can you be?</span></td>
+<td style="text-align: left;"><span class="fragment" data-fragment-index="9"><strong>Randomness:</strong> When you can’t calculate it, simulate it.</span></td>
+</tr>
+</tbody>
+</table>
+<aside class="notes">
+<p>Answer, row by row:</p>
+<ol type="1">
+<li>Optimal stopping: we look at the first 37% of offers without accepting any, then we take the first offer that beats them all.</li>
+<li>Explore and exploit: while we have time, we explore the new supplier with a small order; when time is short, we exploit the reliable one.</li>
+<li>Caching: the products picked last stay near the dispatch, the ones not picked for the longest time go to the back.</li>
+<li>Scheduling: first we choose the goal, for example the fewest late orders or the shortest average wait, then the order follows from that goal.</li>
+<li>Randomness: we simulate the project many times, then we give the customer a date we hit in, say, 90% of the runs instead of the plan value.</li>
+</ol>
+<p>We can say: five different situations, five ideas, and each of them fits into one short sentence.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section></section>
 <section>
 
@@ -204,117 +247,32 @@ Dr.&nbsp;Nils Roemer, External Lecturer
 <div class="roadmap">
 <ol type="1">
 <li><span class="roadmap-item done">Looking back: five ideas for better decisions</span></li>
-<li><span class="roadmap-item current">Computational kindness: easy and fair for others</span></li>
+<li><span class="roadmap-item current">Computational kindness: make it easy for others</span></li>
 <li><span class="roadmap-item future">Looking ahead: where to go from here</span></li>
 </ol>
 </div>
 </section>
-<section id="computational-kindness" class="slide level2" data-background-color="#000000" data-background-image="../images/bg/lec06-kindness.jpg" data-background-size="cover" data-background-position="center">
-<h2><span class="invert-font">Computational Kindness</span></h2>
-<div class="fragment">
-<p><span class="invert-font"><span class="highlight">Question:</span> <strong>An idea what that is?</strong></span></p>
+<section id="which-message-would-you-rather-get" class="slide level2">
+<h2>Which message would you rather get?</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="message-box">
+<p><strong>A:</strong> “Let’s meet next week. When works for you?”</p>
 </div>
-<div class="fragment">
-<div class="invert-font">
+</div><div class="column" style="width:50%;">
+<div class="message-box">
+<p><strong>B:</strong> “Can you do Tuesday at 1&nbsp;pm or Thursday at 10&nbsp;am?”</p>
+</div>
+</div></div>
+<p><span class="question">Question:</span> <strong>Which one, and why?</strong></p>
 <ul>
-<li>Idea of introducing <span class="highlight">empathy in algorithms</span></li>
-<li><strong>Consider human cognitive load and limitations</strong></li>
-<li>Making choices that <strong>reduce mental burden</strong> for others</li>
-<li>Creating systems that are <strong>easy to understand and interact</strong></li>
+<li class="fragment">A sounds polite, but it hands the work to you</li>
+<li class="fragment">B does the thinking for you: you only have to say yes or no</li>
+<li class="fragment">The authors of our book tried it: people said yes more often to a concrete slot than to “a convenient time this week”<sup>1</sup></li>
 </ul>
-</div>
-<div class="footer">
-
-</div>
-</div>
-</section>
-<section id="propose-two-slots-instead-of-asking-when-are-you-free" class="slide level2">
-<h2>Propose two slots instead of asking “when are you free?”</h2>
-<ul>
-<li><span class="highlight">Propose specific times!</span></li>
-<li>Don’t ask “when are you free?”</li>
-<li><strong>Reduces</strong> cognitive load for others</li>
-<li><strong>Transforms</strong> an open-ended problem</li>
-</ul>
-<div class="fragment">
-<div class="callout callout-important callout-style-simple">
-<div class="callout-body">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-content">
-<p><strong>Now a simple yes/no decision!</strong></p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="say-what-you-prefer" class="slide level2">
-<h2>Say what you prefer</h2>
-<ul>
-<li><span class="highlight">Be explicit rather than implicit</span></li>
-<li>Provide <strong>clear</strong> options instead</li>
-<li><strong>Avoid</strong> open-ended questions</li>
-<li>State your <strong>preferences</strong></li>
-</ul>
-<div class="fragment">
-<div class="callout callout-important callout-style-simple">
-<div class="callout-body">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-content">
-<p><strong>Avoid</strong> deferring → “I’m fine with <span class="highlight">whatever</span>”!</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="im-free-whenever-is-not-helpful" class="slide level2">
-<h2>“I’m free whenever” is not helpful</h2>
-<ul>
-<li>“I’m free whenever” <span class="highlight">seems helpful</span></li>
-<li><span class="highlight">But it is not!</span></li>
-</ul>
-<div class="fragment">
-<ul>
-<li>Forces others to <strong>consider all possibilities</strong></li>
-<li><strong>Increases</strong> cognitive load</li>
-<li>Makes decision-making <strong>more complex</strong></li>
-</ul>
-</div>
-</section>
-<section id="four-principles-of-computational-kindness" class="slide level2">
-<h2>Four principles of computational kindness</h2>
-<ol type="1">
-<li><strong>Reduce Options</strong>: Fewer choices lead to <span class="highlight">better decisions</span></li>
-<li><strong>Be Explicit</strong>: Clear constraints <span class="highlight">help</span> others decide</li>
-<li><strong>Consider Cognitive Load</strong>: Design interactions minimizing <span class="highlight">mental effort</span> for others</li>
-<li><strong>Make Decisions</strong>: <span class="highlight">Taking responsibility</span> can be kind</li>
-</ol>
-</section>
-<section id="biased-data-leads-to-biased-decisions" class="slide level2">
-<h2>Biased data leads to biased decisions</h2>
-<ul>
-<li>Algorithms increasingly decide <strong>about people</strong>: credit, job ads, CV screening</li>
-<li>They learn from <strong>historical data</strong>, including its <span class="highlight">biases</span></li>
-<li>Amazon dropped a CV-screening tool that downgraded CVs mentioning “women’s”<sup>1</sup></li>
-</ul>
-<div class="fragment">
-<p>Kindness also means thinking about the <strong>people affected</strong> by our algorithms.</p>
-</div>
-<aside><ol class="aside-footnotes"><li id="fn1"><p>Dastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters, 10 October 2018.</p></li></ol></aside></section>
-<section id="where-bias-comes-from" class="slide level2">
-<h2>Where bias comes from</h2>
-<ul>
-<li><strong>Data:</strong> some groups are missing (<span class="highlight">selection bias</span>, Lecture V)</li>
-<li><strong>Objective:</strong> optimizing only speed or profit ignores who bears the errors</li>
-<li><strong>Feedback loops:</strong> decisions shape the next data<sup>1</sup></li>
-</ul>
-<div class="fragment">
-<p>Fairness is a design decision: <strong>test</strong> outcomes for groups, <strong>explain</strong> decisions, keep a <strong>human</strong> in the loop.</p>
 <aside class="notes">
-<p>Feedback loops: decisions shape the next data, for example more checks where we already checked a lot, so the data confirms the earlier decision. Fairness is a design decision: test outcomes for different groups, explain decisions, and keep a human in the loop.</p>
+<p>Answer: B. With A, we have to look at our whole week, guess what suits the other person and suggest something ourselves. With B, we only check two slots and answer yes or no.</p>
+<p>We can say: B is not less polite than A, it is kinder, because it takes the hard part of the decision away from the other person.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -326,32 +284,87 @@ Dr.&nbsp;Nils Roemer, External Lecturer
           overflow: hidden!important;
           display:block!important;
       }</style></aside>
+<aside><ol class="aside-footnotes"><li id="fn1"><p>Christian &amp; Griffiths (2016), Conclusion.</p></li></ol></aside></section>
+<section id="im-flexible" class="slide level2">
+<h2>“I’m flexible”</h2>
+<div class="statement">
+<div class="line-block">“I’m flexible.”<br>
+“Whatever you like.”<br>
+“Anything is fine.”</div>
 </div>
-<aside><ol class="aside-footnotes"><li id="fn2"><p>Ensign, D. et al.&nbsp;(2018). Runaway feedback loops in predictive policing. Proceedings of Machine Learning Research, 81, 160–171.</p></li></ol></aside></section>
-<section id="three-questions-before-you-deploy-an-algorithm" class="slide level2">
-<h2>Three questions before you deploy an algorithm</h2>
-<p><span class="question">Question:</span> <strong>Before you deploy an algorithm, ask:</strong></p>
+<p><span class="question">Question:</span> <strong>What is the problem with these answers?</strong></p>
 <ul>
-<li>Who is affected, and who is <strong>missing</strong> in the data?</li>
-<li>Can a person <strong>understand and contest</strong> the decision?</li>
-<li>Does it <strong>reduce or add burden</strong> for the people involved?</li>
+<li class="fragment">They push the thinking back to the other person</li>
+<li class="fragment">Kinder: say what you prefer, or at least rule something out</li>
+<li class="fragment">In a group: everyone crosses out their least favorite option</li>
 </ul>
-</section>
-<section id="your-turn-be-kind-in-three-situations" class="slide level2">
-<h2>Your turn: be kind in three situations</h2>
-<p><span class="highlight">Think about it:</span> <strong>How could you apply computational kindness here?</strong></p>
-<ul>
-<li>Planning a <strong>group dinner</strong> with friends</li>
-<li>Asking your professor for <strong>thesis feedback</strong></li>
-<li>Coordinating a <strong>team project</strong> at work</li>
-</ul>
-</section>
-<section id="computational-kindness-easy-and-fair-for-others-1" class="slide level2 section-covered">
-<h2>Computational kindness: easy and fair for others</h2>
-<div class="section-covered">
-<p><span class="eyebrow">What we covered</span></p>
-<p><span class="statement">Good algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.</span></p>
+<div class="fragment">
+<p>This is <strong>computational kindness</strong>: make the problem easy for the other person.</p>
 </div>
+<aside class="notes">
+<p>Answer: They sound generous, but they leave the whole problem with the other person, who now has to guess what we would like. Saying what we prefer, or at least what we do not want, makes the problem smaller.</p>
+<p>We can say: “I’m flexible” feels polite, but often the kindest thing is to make a clear proposal.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+</section>
+<section id="kindness-can-be-built-in" class="slide level2">
+<h2>Kindness can be built in</h2>
+<p>Some designs take the decision away:</p>
+<ul>
+<li><strong>A parking garage as a spiral:</strong> one way up, take the first free space. No searching, no deciding.</li>
+<li><strong>A display at the bus stop:</strong> “next bus in 10 minutes”. You decide once, instead of wondering every minute.</li>
+</ul>
+<div class="fragment">
+<p>Computational kindness is also a design principle.<sup>1</sup></p>
+</div>
+<aside class="notes">
+<p>Remember Lecture I: looking for a parking space is an optimal stopping problem. Do we take this space or hope for a better one closer to the entrance? In a spiral garage, this problem does not even come up: there is only one way, and the first free space is the right one.</p>
+<p>We can say: the kindest design is often the one where nobody has to make a hard decision at all.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
+<aside><ol class="aside-footnotes"><li id="fn2"><p>Christian &amp; Griffiths (2016), Conclusion.</p></li></ol></aside></section>
+<section id="kindness-in-real-life" class="slide level2">
+<h2>Kindness in real life</h2>
+<ul>
+<li><strong>You:</strong> propose two options and a deadline: “If I don’t hear from you by Friday, I’ll book the first one.”</li>
+<li><strong>Companies:</strong> a delivery window instead of “sometime tomorrow”</li>
+<li><strong>Companies:</strong> live tracking, so customers don’t have to keep checking</li>
+</ul>
+<div class="fragment">
+<p>Good service is often just computational kindness.</p>
+</div>
+<aside class="notes">
+<p>A deadline with a default is kind: the other person can still say no, but if they do nothing, the problem is solved anyway. A delivery window lets customers plan their day. Live tracking saves them from checking again and again.</p>
+<p>We can say: many things we call good service simply take thinking off the customer’s plate.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section></section>
 <section>
 
@@ -360,116 +373,51 @@ Dr.&nbsp;Nils Roemer, External Lecturer
 <div class="roadmap">
 <ol type="1">
 <li><span class="roadmap-item done">Looking back: five ideas for better decisions</span></li>
-<li><span class="roadmap-item done">Computational kindness: easy and fair for others</span></li>
+<li><span class="roadmap-item done">Computational kindness: make it easy for others</span></li>
 <li><span class="roadmap-item current">Looking ahead: where to go from here</span></li>
 </ol>
 </div>
 </section>
-<section id="how-to-continue-learning" class="slide level2" data-background-color="#000000" data-background-image="../images/bg/lec06-learning.jpg" data-background-size="cover" data-background-position="center">
-<h2><span class="invert-font">How to continue learning?</span></h2>
-<div class="invert-font">
-<ul>
-<li>We have covered <strong>a lot of topics</strong></li>
-<li>But there are <strong>many more</strong> to explore!</li>
-</ul>
-</div>
-</section>
-<section id="bayes-rule-update-your-beliefs-with-new-evidence" class="slide level2">
-<h2>Bayes’ rule: update your beliefs with new evidence</h2>
-<ul>
-<li>Fundamental theorem in probability theory</li>
-<li>Updates probability of hypothesis based on <span class="highlight">new evidence</span></li>
-<li>Used in <strong>statistics, machine learning, and decision-making</strong></li>
-</ul>
-<div class="fragment">
-<div class="callout callout-important callout-style-simple">
-<div class="callout-body">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-content">
-<p>Helps make <strong>informed predictions and decisions</strong> under uncertainty in the real world!</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="overfitting-a-model-that-learned-the-past-too-well" class="slide level2">
-<h2>Overfitting: a model that learned the past too well</h2>
-<ul>
-<li>Occurs when a model <span class="highlight">learns the training data too well</span></li>
-<li><strong>Captures noise and outliers</strong> rather than pattern</li>
-<li>Results in <strong>poor generalization to new data</strong></li>
-</ul>
-<div class="fragment">
-<div class="callout callout-important callout-style-simple">
-<div class="callout-body">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-content">
-<p>Several ways to counter overfitting, e.g.&nbsp;cross-validation.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="game-theory-decisions-when-others-decide-too" class="slide level2">
-<h2>Game theory: decisions when others decide too</h2>
-<ul>
-<li>Strategic interactions among <span class="highlight">rational decision-makers</span></li>
-<li>Analyzes situations with <strong>multiple agents</strong> and their strategies</li>
-</ul>
-<div class="fragment">
-<div class="callout callout-important callout-style-simple">
-<div class="callout-body">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-content">
-<p><strong>Many applications</strong> in economics, politics, and biology!</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="networking-how-information-travels" class="slide level2">
-<h2>Networking: how information travels</h2>
-<ul>
-<li>Study of <strong>information exchange</strong> over networks</li>
-<li>Includes <span class="highlight">understanding protocols and data transmission</span></li>
-<li>Optimizes <strong>network resources</strong></li>
-</ul>
-<div class="fragment">
-<div class="callout callout-important callout-style-simple">
-<div class="callout-body">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-content">
-<p><strong>Important</strong> in computer networks, the internet and social life!</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="relaxation-solve-an-easier-version-first" class="slide level2">
-<h2>Relaxation: solve an easier version first</h2>
-<ul>
-<li>Simplifies <span class="highlight">complex problems</span> to make them more tractable</li>
-<li>Involves <strong>relaxing certain constraints</strong></li>
-<li>Provides insights or <strong>approximate</strong> solutions</li>
-</ul>
-</section>
-<section id="keep-programming" class="slide level2">
-<h2>Keep programming</h2>
-<ul>
-<li>The best way to keep learning is to <span class="highlight">keep programming</span></li>
-<li>In your studies, in your thesis, in your job</li>
-<li><strong>There are many interesting topics to explore!</strong></li>
-</ul>
+<section id="six-more-ideas-in-the-book" class="slide level2">
+<h2>Six more ideas in the book</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Idea</th>
+<th style="text-align: left;">Everyday question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Sorting</td>
+<td style="text-align: left;">Is it worth tidying up?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bayes’s rule</td>
+<td style="text-align: left;">How long will this still last?</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Overfitting</td>
+<td style="text-align: left;">When is thinking less better?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Relaxation</td>
+<td style="text-align: left;">What if I ignore one rule for a moment?</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Networking</td>
+<td style="text-align: left;">How often should I try again?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Game theory</td>
+<td style="text-align: left;">What will the others do?</td>
+</tr>
+</tbody>
+</table>
+<p>Each one has its own chapter.<sup>1</sup></p>
 <aside class="notes">
-<p>Potentially you will continue programming during your studies. Coding in your thesis is another great way to improve. Try to find a way to apply programming in your work.</p>
+<p>We did not have time for these six ideas, but each of them has its own chapter in the book. Sorting: often searching a messy pile is cheaper than keeping everything sorted. Bayes’s rule: we predict from what we already know. Overfitting: sometimes a simpler plan works better. Relaxation: solve an easier version of the problem first. Networking: wait longer after each failed try. Game theory: our best choice depends on what the others choose.</p>
+<p>We can say: if one of these questions sounds interesting, the chapter is a good place to continue.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -481,24 +429,28 @@ Dr.&nbsp;Nils Roemer, External Lecturer
           overflow: hidden!important;
           display:block!important;
       }</style></aside>
-</section>
-<section id="advent-of-code-a-puzzle-a-day-in-december" class="slide level2">
-<h2>Advent of Code: a puzzle a day in December</h2>
+<aside><ol class="aside-footnotes"><li id="fn3"><p>Christian &amp; Griffiths (2016), chapters 3, 6, 7, 8, 10 and 11.</p></li></ol></aside></section>
+<section id="keep-programming" class="slide level2">
+<h2>Keep programming</h2>
 <ul>
-<li><a href="https://adventofcode.com/">Advent of Code</a> is a fun way to keep programming</li>
-<li>Here you can solve programming puzzles during Advent</li>
-<li>It is <strong>completely free</strong> and ad-free and starts each year at 01.12.</li>
+<li>The best way to keep learning is to keep programming</li>
+<li>In your studies, your thesis, your job</li>
+<li><strong><a href="https://adventofcode.com/">Advent of Code</a>:</strong> twelve small programming puzzles, one per day from 1 to 12 December, free of charge</li>
 </ul>
-<center>
-<img src="../images/gif/lec06-first.gif" width="280" height="280" alt="">
-</center>
-</section>
-<section id="looking-ahead-where-to-go-from-here-1" class="slide level2 section-covered">
-<h2>Looking ahead: where to go from here</h2>
-<div class="section-covered">
-<p><span class="eyebrow">What we covered</span></p>
-<p><span class="statement">Many more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming.</span></p>
-</div>
+<p>It is running right now.</p>
+<aside class="notes">
+<p>Programming is like a language: we only keep it if we use it. Look for small tasks in your studies, your thesis or your job that a short script could do for you. Advent of Code is a good start: the puzzles begin easy and get harder each day.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
 <section id="what-we-covered" class="slide level2 lecture-closing">
 <h2>What we covered</h2>
@@ -508,19 +460,19 @@ Dr.&nbsp;Nils Roemer, External Lecturer
 <p>Optimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.</p>
 </div>
 <div class="covered-item">
-<p><span class="eyebrow">Computational kindness: easy and fair for others</span></p>
-<p>Good algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.</p>
+<p><span class="eyebrow">Computational kindness: make it easy for others</span></p>
+<p>Good decisions save effort. The kindest ones save effort for others.</p>
 </div>
 <div class="covered-item">
 <p><span class="eyebrow">Looking ahead: where to go from here</span></p>
-<p>Many more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming.</p>
+<p>The book has six more ideas, and the best way to keep learning is to keep programming.</p>
 </div>
 </div>
 </section>
 <section id="why-it-matters" class="slide level2 lecture-closing">
 <h2>Why it matters</h2>
 <div class="lecture-why closing">
-<p>“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.</p>
+<p>“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.</p>
 </div>
 </section>
 <section id="section" class="slide level2 loud-slide lecture-key">
@@ -533,11 +485,11 @@ Dr.&nbsp;Nils Roemer, External Lecturer
 <h2>That’s it for the lecture series!</h2>
 <ul>
 <li>We have covered the basics of Python and six ideas for better decisions</li>
-<li>If you have questions or feedback, <span class="highlight">please let me know!</span></li>
+<li>Thank you for a great course</li>
 <li>All the best for your studies and your career!</li>
 </ul>
 <aside class="notes">
-<p>I hope you enjoyed the lecture and found it helpful.</p>
+<p>Thank you all for your work and your questions during the course.</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -550,11 +502,28 @@ Dr.&nbsp;Nils Roemer, External Lecturer
           display:block!important;
       }</style></aside>
 </section>
-<section id="section-1" class="slide level2" data-background-color="#000000">
-<h2></h2>
-<center>
-<img src="../images/gif/lec06-second.gif" width="480" height="355" alt="">
-</center>
+<section id="now-its-your-turn-final-projects" class="slide level2">
+<h2>Now it’s your turn: final projects</h2>
+<p><strong>5 minutes per team</strong></p>
+<ol type="1">
+<li>The problem, on one slide</li>
+<li>Live demo</li>
+<li>One thing that worked well with AI, one that didn’t</li>
+</ol>
+<p>While one team presents, the next team gets ready.</p>
+<aside class="notes">
+<p>We keep the time strictly, so that every team gets the same chance. The next team connects its laptop while the previous one answers questions.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section></section>
 <section>
 <section id="literature" class="title-slide slide level1 title center">
@@ -566,7 +535,7 @@ Dr.&nbsp;Nils Roemer, External Lecturer
 <ul>
 <li>Christian, B., &amp; Griffiths, T. (2016). Algorithms to live by: the computer science of human decisions. First international edition. New York, Henry Holt and Company.<sup>1</sup></li>
 </ul>
-<aside><ol class="aside-footnotes"><li id="fn3"><p>The main inspiration for this lecture. We have read it and discussed it in depth, always wanting to translate it into a course.</p></li></ol></aside></section>
+<aside><ol class="aside-footnotes"><li id="fn4"><p>The main inspiration for this lecture. We have read it and discussed it in depth, always wanting to translate it into a course.</p></li></ol></aside></section>
 <section id="books-on-programming" class="slide level2">
 <h2>Books on Programming</h2>
 <ul>

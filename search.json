@@ -565,189 +565,91 @@
     "href": "lectures/lec_06_presentation.html#today-in-one-sentence",
     "title": "Lecture VI: Computational Kindness",
     "section": "Today in one sentence",
-    "text": "Today in one sentence\n\nThe best algorithms don’t just solve a problem, they make life easier and fairer for the people affected.\n\n\nWhy it matters\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues."
+    "text": "Today in one sentence\n\nThe best algorithms don’t just solve a problem, they make life easier for the people around us.\n\n\nWhy it matters\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.\n\n\nTiming: the lecture takes at most 15 minutes, then the final presentations start. Part 1 about four minutes, part 2 about seven minutes, part 3 about two minutes, closing about two minutes.\nToday we look back at the five ideas of this course, add a sixth one, computational kindness, and see where to go from here."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#roadmap",
     "href": "lectures/lec_06_presentation.html#roadmap",
     "title": "Lecture VI: Computational Kindness",
     "section": "Roadmap",
-    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: easy and fair for others\nLooking ahead: where to go from here"
+    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: make it easy for others\nLooking ahead: where to go from here"
   },
   {
-    "objectID": "lectures/lec_06_presentation.html#five-ideas-from-this-course",
-    "href": "lectures/lec_06_presentation.html#five-ideas-from-this-course",
+    "objectID": "lectures/lec_06_presentation.html#which-idea-helps-here",
+    "href": "lectures/lec_06_presentation.html#which-idea-helps-here",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Five ideas from this course",
-    "text": "Five ideas from this course\n\nOptimal stopping: when to stop looking\nExplore and exploit: balance the new and the known\nCaching: keep what you use close, let go of the rest\nScheduling: your goal decides your order\nRandomness: simulate what you can’t calculate\n\n\nToday we add a sixth idea, computational kindness: reducing the burden for others and designing fair algorithms."
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#looking-back-five-ideas-for-better-decisions-1",
-    "href": "lectures/lec_06_presentation.html#looking-back-five-ideas-for-better-decisions-1",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Looking back: five ideas for better decisions",
-    "text": "Looking back: five ideas for better decisions\n\nWhat we covered\nOptimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions."
+    "section": "Which idea helps here?",
+    "text": "Which idea helps here?\nQuestion: Which idea from this course helps?\n\n\n\n\n\n\n\nSituation\nIdea\n\n\n\n\nYou sell a used company van. Each offer is only valid today: accept it or wait for a better one?\nOptimal stopping: Look first. Then leap.\n\n\nYour long-time supplier is reliable. A new one promises better prices. Who gets the next order?\nExplore and exploit: Explore early. Exploit late.\n\n\nThe pick area next to the dispatch is full. Which products stay, which go to the back?\nCaching: What you used last, you’ll need next.\n\n\nTen customer orders, one machine. Which one do you produce first?\nScheduling: First choose your goal. Then choose your order.\n\n\nThe plan says 21 days. The customer wants a firm date. How sure can you be?\nRandomness: When you can’t calculate it, simulate it.\n\n\n\n\nAnswer, row by row:\n\nOptimal stopping: we look at the first 37% of offers without accepting any, then we take the first offer that beats them all.\nExplore and exploit: while we have time, we explore the new supplier with a small order; when time is short, we exploit the reliable one.\nCaching: the products picked last stay near the dispatch, the ones not picked for the longest time go to the back.\nScheduling: first we choose the goal, for example the fewest late orders or the shortest average wait, then the order follows from that goal.\nRandomness: we simulate the project many times, then we give the customer a date we hit in, say, 90% of the runs instead of the plan value.\n\nWe can say: five different situations, five ideas, and each of them fits into one short sentence."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#roadmap-1",
     "href": "lectures/lec_06_presentation.html#roadmap-1",
     "title": "Lecture VI: Computational Kindness",
     "section": "Roadmap",
-    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: easy and fair for others\nLooking ahead: where to go from here"
+    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: make it easy for others\nLooking ahead: where to go from here"
   },
   {
-    "objectID": "lectures/lec_06_presentation.html#computational-kindness",
-    "href": "lectures/lec_06_presentation.html#computational-kindness",
+    "objectID": "lectures/lec_06_presentation.html#which-message-would-you-rather-get",
+    "href": "lectures/lec_06_presentation.html#which-message-would-you-rather-get",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Computational Kindness",
-    "text": "Computational Kindness\n\nQuestion: An idea what that is?\n\n\n\n\nIdea of introducing empathy in algorithms\nConsider human cognitive load and limitations\nMaking choices that reduce mental burden for others\nCreating systems that are easy to understand and interact"
+    "section": "Which message would you rather get?",
+    "text": "Which message would you rather get?\n\n\n\nA: “Let’s meet next week. When works for you?”\n\n\n\nB: “Can you do Tuesday at 1 pm or Thursday at 10 am?”\n\n\nQuestion: Which one, and why?\n\nA sounds polite, but it hands the work to you\nB does the thinking for you: you only have to say yes or no\nThe authors of our book tried it: people said yes more often to a concrete slot than to “a convenient time this week”1\n\n\nAnswer: B. With A, we have to look at our whole week, guess what suits the other person and suggest something ourselves. With B, we only check two slots and answer yes or no.\nWe can say: B is not less polite than A, it is kinder, because it takes the hard part of the decision away from the other person.\n\nChristian & Griffiths (2016), Conclusion."
   },
   {
-    "objectID": "lectures/lec_06_presentation.html#propose-two-slots-instead-of-asking-when-are-you-free",
-    "href": "lectures/lec_06_presentation.html#propose-two-slots-instead-of-asking-when-are-you-free",
+    "objectID": "lectures/lec_06_presentation.html#im-flexible",
+    "href": "lectures/lec_06_presentation.html#im-flexible",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Propose two slots instead of asking “when are you free?”",
-    "text": "Propose two slots instead of asking “when are you free?”\n\nPropose specific times!\nDon’t ask “when are you free?”\nReduces cognitive load for others\nTransforms an open-ended problem\n\n\n\n\n\n\n\n\nNow a simple yes/no decision!"
+    "section": "“I’m flexible”",
+    "text": "“I’m flexible”\n\n“I’m flexible.”\n“Whatever you like.”\n“Anything is fine.”\n\nQuestion: What is the problem with these answers?\n\nThey push the thinking back to the other person\nKinder: say what you prefer, or at least rule something out\nIn a group: everyone crosses out their least favorite option\n\n\nThis is computational kindness: make the problem easy for the other person.\n\n\nAnswer: They sound generous, but they leave the whole problem with the other person, who now has to guess what we would like. Saying what we prefer, or at least what we do not want, makes the problem smaller.\nWe can say: “I’m flexible” feels polite, but often the kindest thing is to make a clear proposal."
   },
   {
-    "objectID": "lectures/lec_06_presentation.html#say-what-you-prefer",
-    "href": "lectures/lec_06_presentation.html#say-what-you-prefer",
+    "objectID": "lectures/lec_06_presentation.html#kindness-can-be-built-in",
+    "href": "lectures/lec_06_presentation.html#kindness-can-be-built-in",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Say what you prefer",
-    "text": "Say what you prefer\n\nBe explicit rather than implicit\nProvide clear options instead\nAvoid open-ended questions\nState your preferences\n\n\n\n\n\n\n\n\nAvoid deferring → “I’m fine with whatever”!"
+    "section": "Kindness can be built in",
+    "text": "Kindness can be built in\nSome designs take the decision away:\n\nA parking garage as a spiral: one way up, take the first free space. No searching, no deciding.\nA display at the bus stop: “next bus in 10 minutes”. You decide once, instead of wondering every minute.\n\n\nComputational kindness is also a design principle.1\n\n\nRemember Lecture I: looking for a parking space is an optimal stopping problem. Do we take this space or hope for a better one closer to the entrance? In a spiral garage, this problem does not even come up: there is only one way, and the first free space is the right one.\nWe can say: the kindest design is often the one where nobody has to make a hard decision at all.\n\nChristian & Griffiths (2016), Conclusion."
   },
   {
-    "objectID": "lectures/lec_06_presentation.html#im-free-whenever-is-not-helpful",
-    "href": "lectures/lec_06_presentation.html#im-free-whenever-is-not-helpful",
+    "objectID": "lectures/lec_06_presentation.html#kindness-in-real-life",
+    "href": "lectures/lec_06_presentation.html#kindness-in-real-life",
     "title": "Lecture VI: Computational Kindness",
-    "section": "“I’m free whenever” is not helpful",
-    "text": "“I’m free whenever” is not helpful\n\n“I’m free whenever” seems helpful\nBut it is not!\n\n\n\nForces others to consider all possibilities\nIncreases cognitive load\nMakes decision-making more complex"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#four-principles-of-computational-kindness",
-    "href": "lectures/lec_06_presentation.html#four-principles-of-computational-kindness",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Four principles of computational kindness",
-    "text": "Four principles of computational kindness\n\nReduce Options: Fewer choices lead to better decisions\nBe Explicit: Clear constraints help others decide\nConsider Cognitive Load: Design interactions minimizing mental effort for others\nMake Decisions: Taking responsibility can be kind"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#biased-data-leads-to-biased-decisions",
-    "href": "lectures/lec_06_presentation.html#biased-data-leads-to-biased-decisions",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Biased data leads to biased decisions",
-    "text": "Biased data leads to biased decisions\n\nAlgorithms increasingly decide about people: credit, job ads, CV screening\nThey learn from historical data, including its biases\nAmazon dropped a CV-screening tool that downgraded CVs mentioning “women’s”1\n\n\nKindness also means thinking about the people affected by our algorithms.\n\nDastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters, 10 October 2018."
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#where-bias-comes-from",
-    "href": "lectures/lec_06_presentation.html#where-bias-comes-from",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Where bias comes from",
-    "text": "Where bias comes from\n\nData: some groups are missing (selection bias, Lecture V)\nObjective: optimizing only speed or profit ignores who bears the errors\nFeedback loops: decisions shape the next data1\n\n\nFairness is a design decision: test outcomes for groups, explain decisions, keep a human in the loop.\n\nFeedback loops: decisions shape the next data, for example more checks where we already checked a lot, so the data confirms the earlier decision. Fairness is a design decision: test outcomes for different groups, explain decisions, and keep a human in the loop.\n\n\nEnsign, D. et al. (2018). Runaway feedback loops in predictive policing. Proceedings of Machine Learning Research, 81, 160–171."
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#three-questions-before-you-deploy-an-algorithm",
-    "href": "lectures/lec_06_presentation.html#three-questions-before-you-deploy-an-algorithm",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Three questions before you deploy an algorithm",
-    "text": "Three questions before you deploy an algorithm\nQuestion: Before you deploy an algorithm, ask:\n\nWho is affected, and who is missing in the data?\nCan a person understand and contest the decision?\nDoes it reduce or add burden for the people involved?"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#your-turn-be-kind-in-three-situations",
-    "href": "lectures/lec_06_presentation.html#your-turn-be-kind-in-three-situations",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Your turn: be kind in three situations",
-    "text": "Your turn: be kind in three situations\nThink about it: How could you apply computational kindness here?\n\nPlanning a group dinner with friends\nAsking your professor for thesis feedback\nCoordinating a team project at work"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#computational-kindness-easy-and-fair-for-others-1",
-    "href": "lectures/lec_06_presentation.html#computational-kindness-easy-and-fair-for-others-1",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Computational kindness: easy and fair for others",
-    "text": "Computational kindness: easy and fair for others\n\nWhat we covered\nGood algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions."
+    "section": "Kindness in real life",
+    "text": "Kindness in real life\n\nYou: propose two options and a deadline: “If I don’t hear from you by Friday, I’ll book the first one.”\nCompanies: a delivery window instead of “sometime tomorrow”\nCompanies: live tracking, so customers don’t have to keep checking\n\n\nGood service is often just computational kindness.\n\n\nA deadline with a default is kind: the other person can still say no, but if they do nothing, the problem is solved anyway. A delivery window lets customers plan their day. Live tracking saves them from checking again and again.\nWe can say: many things we call good service simply take thinking off the customer’s plate."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#roadmap-2",
     "href": "lectures/lec_06_presentation.html#roadmap-2",
     "title": "Lecture VI: Computational Kindness",
     "section": "Roadmap",
-    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: easy and fair for others\nLooking ahead: where to go from here"
+    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: make it easy for others\nLooking ahead: where to go from here"
   },
   {
-    "objectID": "lectures/lec_06_presentation.html#how-to-continue-learning",
-    "href": "lectures/lec_06_presentation.html#how-to-continue-learning",
+    "objectID": "lectures/lec_06_presentation.html#six-more-ideas-in-the-book",
+    "href": "lectures/lec_06_presentation.html#six-more-ideas-in-the-book",
     "title": "Lecture VI: Computational Kindness",
-    "section": "How to continue learning?",
-    "text": "How to continue learning?\n\n\nWe have covered a lot of topics\nBut there are many more to explore!"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#bayes-rule-update-your-beliefs-with-new-evidence",
-    "href": "lectures/lec_06_presentation.html#bayes-rule-update-your-beliefs-with-new-evidence",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Bayes’ rule: update your beliefs with new evidence",
-    "text": "Bayes’ rule: update your beliefs with new evidence\n\nFundamental theorem in probability theory\nUpdates probability of hypothesis based on new evidence\nUsed in statistics, machine learning, and decision-making\n\n\n\n\n\n\n\n\nHelps make informed predictions and decisions under uncertainty in the real world!"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#overfitting-a-model-that-learned-the-past-too-well",
-    "href": "lectures/lec_06_presentation.html#overfitting-a-model-that-learned-the-past-too-well",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Overfitting: a model that learned the past too well",
-    "text": "Overfitting: a model that learned the past too well\n\nOccurs when a model learns the training data too well\nCaptures noise and outliers rather than pattern\nResults in poor generalization to new data\n\n\n\n\n\n\n\n\nSeveral ways to counter overfitting, e.g. cross-validation."
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#game-theory-decisions-when-others-decide-too",
-    "href": "lectures/lec_06_presentation.html#game-theory-decisions-when-others-decide-too",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Game theory: decisions when others decide too",
-    "text": "Game theory: decisions when others decide too\n\nStrategic interactions among rational decision-makers\nAnalyzes situations with multiple agents and their strategies\n\n\n\n\n\n\n\n\nMany applications in economics, politics, and biology!"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#networking-how-information-travels",
-    "href": "lectures/lec_06_presentation.html#networking-how-information-travels",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Networking: how information travels",
-    "text": "Networking: how information travels\n\nStudy of information exchange over networks\nIncludes understanding protocols and data transmission\nOptimizes network resources\n\n\n\n\n\n\n\n\nImportant in computer networks, the internet and social life!"
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#relaxation-solve-an-easier-version-first",
-    "href": "lectures/lec_06_presentation.html#relaxation-solve-an-easier-version-first",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Relaxation: solve an easier version first",
-    "text": "Relaxation: solve an easier version first\n\nSimplifies complex problems to make them more tractable\nInvolves relaxing certain constraints\nProvides insights or approximate solutions"
+    "section": "Six more ideas in the book",
+    "text": "Six more ideas in the book\n\n\n\nIdea\nEveryday question\n\n\n\n\nSorting\nIs it worth tidying up?\n\n\nBayes’s rule\nHow long will this still last?\n\n\nOverfitting\nWhen is thinking less better?\n\n\nRelaxation\nWhat if I ignore one rule for a moment?\n\n\nNetworking\nHow often should I try again?\n\n\nGame theory\nWhat will the others do?\n\n\n\nEach one has its own chapter.1\n\nWe did not have time for these six ideas, but each of them has its own chapter in the book. Sorting: often searching a messy pile is cheaper than keeping everything sorted. Bayes’s rule: we predict from what we already know. Overfitting: sometimes a simpler plan works better. Relaxation: solve an easier version of the problem first. Networking: wait longer after each failed try. Game theory: our best choice depends on what the others choose.\nWe can say: if one of these questions sounds interesting, the chapter is a good place to continue.\n\nChristian & Griffiths (2016), chapters 3, 6, 7, 8, 10 and 11."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#keep-programming",
     "href": "lectures/lec_06_presentation.html#keep-programming",
     "title": "Lecture VI: Computational Kindness",
     "section": "Keep programming",
-    "text": "Keep programming\n\nThe best way to keep learning is to keep programming\nIn your studies, in your thesis, in your job\nThere are many interesting topics to explore!\n\n\nPotentially you will continue programming during your studies. Coding in your thesis is another great way to improve. Try to find a way to apply programming in your work."
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#advent-of-code-a-puzzle-a-day-in-december",
-    "href": "lectures/lec_06_presentation.html#advent-of-code-a-puzzle-a-day-in-december",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Advent of Code: a puzzle a day in December",
-    "text": "Advent of Code: a puzzle a day in December\n\nAdvent of Code is a fun way to keep programming\nHere you can solve programming puzzles during Advent\nIt is completely free and ad-free and starts each year at 01.12."
-  },
-  {
-    "objectID": "lectures/lec_06_presentation.html#looking-ahead-where-to-go-from-here-1",
-    "href": "lectures/lec_06_presentation.html#looking-ahead-where-to-go-from-here-1",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Looking ahead: where to go from here",
-    "text": "Looking ahead: where to go from here\n\nWhat we covered\nMany more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming."
+    "text": "Keep programming\n\nThe best way to keep learning is to keep programming\nIn your studies, your thesis, your job\nAdvent of Code: twelve small programming puzzles, one per day from 1 to 12 December, free of charge\n\nIt is running right now.\n\nProgramming is like a language: we only keep it if we use it. Look for small tasks in your studies, your thesis or your job that a short script could do for you. Advent of Code is a good start: the puzzles begin easy and get harder each day."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#what-we-covered",
     "href": "lectures/lec_06_presentation.html#what-we-covered",
     "title": "Lecture VI: Computational Kindness",
     "section": "What we covered",
-    "text": "What we covered\n\n\nLooking back: five ideas for better decisions\nOptimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.\n\n\nComputational kindness: easy and fair for others\nGood algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.\n\n\nLooking ahead: where to go from here\nMany more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming."
+    "text": "What we covered\n\n\nLooking back: five ideas for better decisions\nOptimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.\n\n\nComputational kindness: make it easy for others\nGood decisions save effort. The kindest ones save effort for others.\n\n\nLooking ahead: where to go from here\nThe book has six more ideas, and the best way to keep learning is to keep programming."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#why-it-matters",
     "href": "lectures/lec_06_presentation.html#why-it-matters",
     "title": "Lecture VI: Computational Kindness",
     "section": "Why it matters",
-    "text": "Why it matters\n\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues."
+    "text": "Why it matters\n\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#section",
@@ -761,7 +663,14 @@
     "href": "lectures/lec_06_presentation.html#thats-it-for-the-lecture-series",
     "title": "Lecture VI: Computational Kindness",
     "section": "That’s it for the lecture series!",
-    "text": "That’s it for the lecture series!\n\nWe have covered the basics of Python and six ideas for better decisions\nIf you have questions or feedback, please let me know!\nAll the best for your studies and your career!\n\n\nI hope you enjoyed the lecture and found it helpful."
+    "text": "That’s it for the lecture series!\n\nWe have covered the basics of Python and six ideas for better decisions\nThank you for a great course\nAll the best for your studies and your career!\n\n\nThank you all for your work and your questions during the course."
+  },
+  {
+    "objectID": "lectures/lec_06_presentation.html#now-its-your-turn-final-projects",
+    "href": "lectures/lec_06_presentation.html#now-its-your-turn-final-projects",
+    "title": "Lecture VI: Computational Kindness",
+    "section": "Now it’s your turn: final projects",
+    "text": "Now it’s your turn: final projects\n5 minutes per team\n\nThe problem, on one slide\nLive demo\nOne thing that worked well with AI, one that didn’t\n\nWhile one team presents, the next team gets ready.\n\nWe keep the time strictly, so that every team gets the same chance. The next team connects its laptop while the previous one answers questions."
   },
   {
     "objectID": "lectures/lec_06_presentation.html#interesting-literature-to-start",
@@ -789,7 +698,7 @@
     "href": "lectures/lec_06_kindness.html",
     "title": "Lecture VI: Computational Kindness",
     "section": "",
-    "text": "The best algorithms don’t just solve a problem, they make life easier and fairer for the people affected.\n\n\nWhy it matters\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.",
+    "text": "The best algorithms don’t just solve a problem, they make life easier for the people around us.\n\n\nWhy it matters\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.\n\n\nNotes\nTiming: the lecture takes at most 15 minutes, then the final presentations start. Part 1 about four minutes, part 2 about seven minutes, part 3 about two minutes, closing about two minutes.\nToday we look back at the five ideas of this course, add a sixth one, computational kindness, and see where to go from here.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -800,7 +709,7 @@
     "href": "lectures/lec_06_kindness.html#today-in-one-sentence",
     "title": "Lecture VI: Computational Kindness",
     "section": "",
-    "text": "The best algorithms don’t just solve a problem, they make life easier and fairer for the people affected.\n\n\nWhy it matters\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.",
+    "text": "The best algorithms don’t just solve a problem, they make life easier for the people around us.\n\n\nWhy it matters\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.\n\n\nNotes\nTiming: the lecture takes at most 15 minutes, then the final presentations start. Part 1 about four minutes, part 2 about seven minutes, part 3 about two minutes, closing about two minutes.\nToday we look back at the five ideas of this course, add a sixth one, computational kindness, and see where to go from here.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -811,29 +720,18 @@
     "href": "lectures/lec_06_kindness.html#roadmap",
     "title": "Lecture VI: Computational Kindness",
     "section": "Roadmap",
-    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: easy and fair for others\nLooking ahead: where to go from here",
+    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: make it easy for others\nLooking ahead: where to go from here",
     "crumbs": [
       "06 Kindness",
       "Lecture"
     ]
   },
   {
-    "objectID": "lectures/lec_06_kindness.html#five-ideas-from-this-course",
-    "href": "lectures/lec_06_kindness.html#five-ideas-from-this-course",
+    "objectID": "lectures/lec_06_kindness.html#which-idea-helps-here",
+    "href": "lectures/lec_06_kindness.html#which-idea-helps-here",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Five ideas from this course",
-    "text": "Five ideas from this course\n\nOptimal stopping: when to stop looking\nExplore and exploit: balance the new and the known\nCaching: keep what you use close, let go of the rest\nScheduling: your goal decides your order\nRandomness: simulate what you can’t calculate\n\n\nNotes\nToday we add a sixth idea, computational kindness: reducing the burden for others and designing fair algorithms.",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#looking-back-five-ideas-for-better-decisions-1",
-    "href": "lectures/lec_06_kindness.html#looking-back-five-ideas-for-better-decisions-1",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Looking back: five ideas for better decisions",
-    "text": "Looking back: five ideas for better decisions\n\nWhat we covered\nOptimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.",
+    "section": "Which idea helps here?",
+    "text": "Which idea helps here?\nQuestion: Which idea from this course helps?\n\n\n\n\n\n\n\nSituation\nIdea\n\n\n\n\nYou sell a used company van. Each offer is only valid today: accept it or wait for a better one?\nOptimal stopping: Look first. Then leap.\n\n\nYour long-time supplier is reliable. A new one promises better prices. Who gets the next order?\nExplore and exploit: Explore early. Exploit late.\n\n\nThe pick area next to the dispatch is full. Which products stay, which go to the back?\nCaching: What you used last, you’ll need next.\n\n\nTen customer orders, one machine. Which one do you produce first?\nScheduling: First choose your goal. Then choose your order.\n\n\nThe plan says 21 days. The customer wants a firm date. How sure can you be?\nRandomness: When you can’t calculate it, simulate it.\n\n\n\n\nNotes\nAnswer, row by row:\n\nOptimal stopping: we look at the first 37% of offers without accepting any, then we take the first offer that beats them all.\nExplore and exploit: while we have time, we explore the new supplier with a small order; when time is short, we exploit the reliable one.\nCaching: the products picked last stay near the dispatch, the ones not picked for the longest time go to the back.\nScheduling: first we choose the goal, for example the fewest late orders or the shortest average wait, then the order follows from that goal.\nRandomness: we simulate the project many times, then we give the customer a date we hit in, say, 90% of the runs instead of the plan value.\n\nWe can say: five different situations, five ideas, and each of them fits into one short sentence.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -844,117 +742,51 @@
     "href": "lectures/lec_06_kindness.html#roadmap-1",
     "title": "Lecture VI: Computational Kindness",
     "section": "Roadmap",
-    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: easy and fair for others\nLooking ahead: where to go from here",
+    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: make it easy for others\nLooking ahead: where to go from here",
     "crumbs": [
       "06 Kindness",
       "Lecture"
     ]
   },
   {
-    "objectID": "lectures/lec_06_kindness.html#computational-kindness",
-    "href": "lectures/lec_06_kindness.html#computational-kindness",
+    "objectID": "lectures/lec_06_kindness.html#which-message-would-you-rather-get",
+    "href": "lectures/lec_06_kindness.html#which-message-would-you-rather-get",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Computational Kindness",
-    "text": "Computational Kindness\nQuestion: An idea what that is?\n\n\nIdea of introducing empathy in algorithms\nConsider human cognitive load and limitations\nMaking choices that reduce mental burden for others\nCreating systems that are easy to understand and interact",
+    "section": "Which message would you rather get?",
+    "text": "Which message would you rather get?\n\n\n\nA: “Let’s meet next week. When works for you?”\n\n\n\nB: “Can you do Tuesday at 1 pm or Thursday at 10 am?”\n\n\n\nQuestion: Which one, and why?\n\n\nA sounds polite, but it hands the work to you\nB does the thinking for you: you only have to say yes or no\nThe authors of our book tried it: people said yes more often to a concrete slot than to “a convenient time this week”1\n\n\n\nNotes\nAnswer: B. With A, we have to look at our whole week, guess what suits the other person and suggest something ourselves. With B, we only check two slots and answer yes or no.\nWe can say: B is not less polite than A, it is kinder, because it takes the hard part of the decision away from the other person.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
     ]
   },
   {
-    "objectID": "lectures/lec_06_kindness.html#propose-two-slots-instead-of-asking-when-are-you-free",
-    "href": "lectures/lec_06_kindness.html#propose-two-slots-instead-of-asking-when-are-you-free",
+    "objectID": "lectures/lec_06_kindness.html#im-flexible",
+    "href": "lectures/lec_06_kindness.html#im-flexible",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Propose two slots instead of asking “when are you free?”",
-    "text": "Propose two slots instead of asking “when are you free?”\n\nPropose specific times!\nDon’t ask “when are you free?”\nReduces cognitive load for others\nTransforms an open-ended problem\n\n\n\n\n\n\n\nNow a simple yes/no decision!",
+    "section": "“I’m flexible”",
+    "text": "“I’m flexible”\n\n“I’m flexible.”\n“Whatever you like.”\n“Anything is fine.”\n\nQuestion: What is the problem with these answers?\n\n\nThey push the thinking back to the other person\nKinder: say what you prefer, or at least rule something out\nIn a group: everyone crosses out their least favorite option\n\n\n\nThis is computational kindness: make the problem easy for the other person.\n\n\nNotes\nAnswer: They sound generous, but they leave the whole problem with the other person, who now has to guess what we would like. Saying what we prefer, or at least what we do not want, makes the problem smaller.\nWe can say: “I’m flexible” feels polite, but often the kindest thing is to make a clear proposal.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
     ]
   },
   {
-    "objectID": "lectures/lec_06_kindness.html#say-what-you-prefer",
-    "href": "lectures/lec_06_kindness.html#say-what-you-prefer",
+    "objectID": "lectures/lec_06_kindness.html#kindness-can-be-built-in",
+    "href": "lectures/lec_06_kindness.html#kindness-can-be-built-in",
     "title": "Lecture VI: Computational Kindness",
-    "section": "Say what you prefer",
-    "text": "Say what you prefer\n\nBe explicit rather than implicit\nProvide clear options instead\nAvoid open-ended questions\nState your preferences\n\n\n\n\n\n\n\nAvoid deferring → “I’m fine with whatever”!",
+    "section": "Kindness can be built in",
+    "text": "Kindness can be built in\nSome designs take the decision away:\n\nA parking garage as a spiral: one way up, take the first free space. No searching, no deciding.\nA display at the bus stop: “next bus in 10 minutes”. You decide once, instead of wondering every minute.\n\n\nComputational kindness is also a design principle.2\n\n\nNotes\nRemember Lecture I: looking for a parking space is an optimal stopping problem. Do we take this space or hope for a better one closer to the entrance? In a spiral garage, this problem does not even come up: there is only one way, and the first free space is the right one.\nWe can say: the kindest design is often the one where nobody has to make a hard decision at all.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
     ]
   },
   {
-    "objectID": "lectures/lec_06_kindness.html#im-free-whenever-is-not-helpful",
-    "href": "lectures/lec_06_kindness.html#im-free-whenever-is-not-helpful",
+    "objectID": "lectures/lec_06_kindness.html#kindness-in-real-life",
+    "href": "lectures/lec_06_kindness.html#kindness-in-real-life",
     "title": "Lecture VI: Computational Kindness",
-    "section": "“I’m free whenever” is not helpful",
-    "text": "“I’m free whenever” is not helpful\n\n“I’m free whenever” seems helpful\nBut it is not!\n\n\nForces others to consider all possibilities\nIncreases cognitive load\nMakes decision-making more complex",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#four-principles-of-computational-kindness",
-    "href": "lectures/lec_06_kindness.html#four-principles-of-computational-kindness",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Four principles of computational kindness",
-    "text": "Four principles of computational kindness\n\nReduce Options: Fewer choices lead to better decisions\nBe Explicit: Clear constraints help others decide\nConsider Cognitive Load: Design interactions minimizing mental effort for others\nMake Decisions: Taking responsibility can be kind",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#biased-data-leads-to-biased-decisions",
-    "href": "lectures/lec_06_kindness.html#biased-data-leads-to-biased-decisions",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Biased data leads to biased decisions",
-    "text": "Biased data leads to biased decisions\n\nAlgorithms increasingly decide about people: credit, job ads, CV screening\nThey learn from historical data, including its biases\nAmazon dropped a CV-screening tool that downgraded CVs mentioning “women’s”1\n\nKindness also means thinking about the people affected by our algorithms.",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#where-bias-comes-from",
-    "href": "lectures/lec_06_kindness.html#where-bias-comes-from",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Where bias comes from",
-    "text": "Where bias comes from\n\nData: some groups are missing (selection bias, Lecture V)\nObjective: optimizing only speed or profit ignores who bears the errors\nFeedback loops: decisions shape the next data2\n\nFairness is a design decision: test outcomes for groups, explain decisions, keep a human in the loop.\n\nNotes\nFeedback loops: decisions shape the next data, for example more checks where we already checked a lot, so the data confirms the earlier decision. Fairness is a design decision: test outcomes for different groups, explain decisions, and keep a human in the loop.",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#three-questions-before-you-deploy-an-algorithm",
-    "href": "lectures/lec_06_kindness.html#three-questions-before-you-deploy-an-algorithm",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Three questions before you deploy an algorithm",
-    "text": "Three questions before you deploy an algorithm\nQuestion: Before you deploy an algorithm, ask:\n\nWho is affected, and who is missing in the data?\nCan a person understand and contest the decision?\nDoes it reduce or add burden for the people involved?",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#your-turn-be-kind-in-three-situations",
-    "href": "lectures/lec_06_kindness.html#your-turn-be-kind-in-three-situations",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Your turn: be kind in three situations",
-    "text": "Your turn: be kind in three situations\nThink about it: How could you apply computational kindness here?\n\nPlanning a group dinner with friends\nAsking your professor for thesis feedback\nCoordinating a team project at work",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#computational-kindness-easy-and-fair-for-others-1",
-    "href": "lectures/lec_06_kindness.html#computational-kindness-easy-and-fair-for-others-1",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Computational kindness: easy and fair for others",
-    "text": "Computational kindness: easy and fair for others\n\nWhat we covered\nGood algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.",
+    "section": "Kindness in real life",
+    "text": "Kindness in real life\n\nYou: propose two options and a deadline: “If I don’t hear from you by Friday, I’ll book the first one.”\nCompanies: a delivery window instead of “sometime tomorrow”\nCompanies: live tracking, so customers don’t have to keep checking\n\n\nGood service is often just computational kindness.\n\n\nNotes\nA deadline with a default is kind: the other person can still say no, but if they do nothing, the problem is solved anyway. A delivery window lets customers plan their day. Live tracking saves them from checking again and again.\nWe can say: many things we call good service simply take thinking off the customer’s plate.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -965,73 +797,18 @@
     "href": "lectures/lec_06_kindness.html#roadmap-2",
     "title": "Lecture VI: Computational Kindness",
     "section": "Roadmap",
-    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: easy and fair for others\nLooking ahead: where to go from here",
+    "text": "Roadmap\n\n\nLooking back: five ideas for better decisions\nComputational kindness: make it easy for others\nLooking ahead: where to go from here",
     "crumbs": [
       "06 Kindness",
       "Lecture"
     ]
   },
   {
-    "objectID": "lectures/lec_06_kindness.html#how-to-continue-learning",
-    "href": "lectures/lec_06_kindness.html#how-to-continue-learning",
+    "objectID": "lectures/lec_06_kindness.html#six-more-ideas-in-the-book",
+    "href": "lectures/lec_06_kindness.html#six-more-ideas-in-the-book",
     "title": "Lecture VI: Computational Kindness",
-    "section": "How to continue learning?",
-    "text": "How to continue learning?\n\n\nWe have covered a lot of topics\nBut there are many more to explore!",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#bayes-rule-update-your-beliefs-with-new-evidence",
-    "href": "lectures/lec_06_kindness.html#bayes-rule-update-your-beliefs-with-new-evidence",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Bayes’ rule: update your beliefs with new evidence",
-    "text": "Bayes’ rule: update your beliefs with new evidence\n\nFundamental theorem in probability theory\nUpdates probability of hypothesis based on new evidence\nUsed in statistics, machine learning, and decision-making\n\n\n\n\n\n\n\nHelps make informed predictions and decisions under uncertainty in the real world!",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#overfitting-a-model-that-learned-the-past-too-well",
-    "href": "lectures/lec_06_kindness.html#overfitting-a-model-that-learned-the-past-too-well",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Overfitting: a model that learned the past too well",
-    "text": "Overfitting: a model that learned the past too well\n\nOccurs when a model learns the training data too well\nCaptures noise and outliers rather than pattern\nResults in poor generalization to new data\n\n\n\n\n\n\n\nSeveral ways to counter overfitting, e.g. cross-validation.",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#game-theory-decisions-when-others-decide-too",
-    "href": "lectures/lec_06_kindness.html#game-theory-decisions-when-others-decide-too",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Game theory: decisions when others decide too",
-    "text": "Game theory: decisions when others decide too\n\nStrategic interactions among rational decision-makers\nAnalyzes situations with multiple agents and their strategies\n\n\n\n\n\n\n\nMany applications in economics, politics, and biology!",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#networking-how-information-travels",
-    "href": "lectures/lec_06_kindness.html#networking-how-information-travels",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Networking: how information travels",
-    "text": "Networking: how information travels\n\nStudy of information exchange over networks\nIncludes understanding protocols and data transmission\nOptimizes network resources\n\n\n\n\n\n\n\nImportant in computer networks, the internet and social life!",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#relaxation-solve-an-easier-version-first",
-    "href": "lectures/lec_06_kindness.html#relaxation-solve-an-easier-version-first",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Relaxation: solve an easier version first",
-    "text": "Relaxation: solve an easier version first\n\nSimplifies complex problems to make them more tractable\nInvolves relaxing certain constraints\nProvides insights or approximate solutions",
+    "section": "Six more ideas in the book",
+    "text": "Six more ideas in the book\n\n\n\nIdea\nEveryday question\n\n\n\n\nSorting\nIs it worth tidying up?\n\n\nBayes’s rule\nHow long will this still last?\n\n\nOverfitting\nWhen is thinking less better?\n\n\nRelaxation\nWhat if I ignore one rule for a moment?\n\n\nNetworking\nHow often should I try again?\n\n\nGame theory\nWhat will the others do?\n\n\n\nEach one has its own chapter.3\n\nNotes\nWe did not have time for these six ideas, but each of them has its own chapter in the book. Sorting: often searching a messy pile is cheaper than keeping everything sorted. Bayes’s rule: we predict from what we already know. Overfitting: sometimes a simpler plan works better. Relaxation: solve an easier version of the problem first. Networking: wait longer after each failed try. Game theory: our best choice depends on what the others choose.\nWe can say: if one of these questions sounds interesting, the chapter is a good place to continue.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -1042,29 +819,7 @@
     "href": "lectures/lec_06_kindness.html#keep-programming",
     "title": "Lecture VI: Computational Kindness",
     "section": "Keep programming",
-    "text": "Keep programming\n\nThe best way to keep learning is to keep programming\nIn your studies, in your thesis, in your job\nThere are many interesting topics to explore!\n\n\nNotes\nPotentially you will continue programming during your studies. Coding in your thesis is another great way to improve. Try to find a way to apply programming in your work.",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#advent-of-code-a-puzzle-a-day-in-december",
-    "href": "lectures/lec_06_kindness.html#advent-of-code-a-puzzle-a-day-in-december",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Advent of Code: a puzzle a day in December",
-    "text": "Advent of Code: a puzzle a day in December\n\nAdvent of Code is a fun way to keep programming\nHere you can solve programming puzzles during Advent\nIt is completely free and ad-free and starts each year at 01.12.",
-    "crumbs": [
-      "06 Kindness",
-      "Lecture"
-    ]
-  },
-  {
-    "objectID": "lectures/lec_06_kindness.html#looking-ahead-where-to-go-from-here-1",
-    "href": "lectures/lec_06_kindness.html#looking-ahead-where-to-go-from-here-1",
-    "title": "Lecture VI: Computational Kindness",
-    "section": "Looking ahead: where to go from here",
-    "text": "Looking ahead: where to go from here\n\nWhat we covered\nMany more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming.",
+    "text": "Keep programming\n\nThe best way to keep learning is to keep programming\nIn your studies, your thesis, your job\nAdvent of Code: twelve small programming puzzles, one per day from 1 to 12 December, free of charge\n\nIt is running right now.\n\nNotes\nProgramming is like a language: we only keep it if we use it. Look for small tasks in your studies, your thesis or your job that a short script could do for you. Advent of Code is a good start: the puzzles begin easy and get harder each day.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -1075,7 +830,7 @@
     "href": "lectures/lec_06_kindness.html#what-we-covered",
     "title": "Lecture VI: Computational Kindness",
     "section": "What we covered",
-    "text": "What we covered\n\n\nLooking back: five ideas for better decisions\nOptimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.\n\n\nComputational kindness: easy and fair for others\nGood algorithms reduce the burden for others and treat people fairly. Biased data leads to biased decisions.\n\n\nLooking ahead: where to go from here\nMany more ideas from computer science help in everyday life, and the best way to keep learning is to keep programming.",
+    "text": "What we covered\n\n\nLooking back: five ideas for better decisions\nOptimal stopping, explore and exploit, caching, scheduling and randomness give you a toolkit for everyday decisions.\n\n\nComputational kindness: make it easy for others\nGood decisions save effort. The kindest ones save effort for others.\n\n\nLooking ahead: where to go from here\nThe book has six more ideas, and the best way to keep learning is to keep programming.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -1086,7 +841,7 @@
     "href": "lectures/lec_06_kindness.html#why-it-matters",
     "title": "Lecture VI: Computational Kindness",
     "section": "Why it matters",
-    "text": "Why it matters\n\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes, products and automated decisions that are easy and fair for customers and colleagues.",
+    "text": "Why it matters\n\n“When works for you?” sounds polite but hands the work to the other person. Proposing two concrete slots is kinder. Companies face the same question at scale: how to design processes and products that are easy for customers and colleagues.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -1108,7 +863,18 @@
     "href": "lectures/lec_06_kindness.html#thats-it-for-the-lecture-series",
     "title": "Lecture VI: Computational Kindness",
     "section": "That’s it for the lecture series!",
-    "text": "That’s it for the lecture series!\n\nWe have covered the basics of Python and six ideas for better decisions\nIf you have questions or feedback, please let me know!\nAll the best for your studies and your career!\n\n\nNotes\nI hope you enjoyed the lecture and found it helpful.",
+    "text": "That’s it for the lecture series!\n\nWe have covered the basics of Python and six ideas for better decisions\nThank you for a great course\nAll the best for your studies and your career!\n\n\nNotes\nThank you all for your work and your questions during the course.",
+    "crumbs": [
+      "06 Kindness",
+      "Lecture"
+    ]
+  },
+  {
+    "objectID": "lectures/lec_06_kindness.html#now-its-your-turn-final-projects",
+    "href": "lectures/lec_06_kindness.html#now-its-your-turn-final-projects",
+    "title": "Lecture VI: Computational Kindness",
+    "section": "Now it’s your turn: final projects",
+    "text": "Now it’s your turn: final projects\n5 minutes per team\n\nThe problem, on one slide\nLive demo\nOne thing that worked well with AI, one that didn’t\n\nWhile one team presents, the next team gets ready.\n\nNotes\nWe keep the time strictly, so that every team gets the same chance. The next team connects its laptop while the previous one answers questions.",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -1119,7 +885,7 @@
     "href": "lectures/lec_06_kindness.html#interesting-literature-to-start",
     "title": "Lecture VI: Computational Kindness",
     "section": "Interesting literature to start",
-    "text": "Interesting literature to start\n\nChristian, B., & Griffiths, T. (2016). Algorithms to live by: the computer science of human decisions. First international edition. New York, Henry Holt and Company.3",
+    "text": "Interesting literature to start\n\nChristian, B., & Griffiths, T. (2016). Algorithms to live by: the computer science of human decisions. First international edition. New York, Henry Holt and Company.4",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -1152,7 +918,7 @@
     "href": "lectures/lec_06_kindness.html#footnotes",
     "title": "Lecture VI: Computational Kindness",
     "section": "Footnotes",
-    "text": "Footnotes\n\n\nDastin, J. (2018). Amazon scraps secret AI recruiting tool that showed bias against women. Reuters, 10 October 2018.↩︎\nEnsign, D. et al. (2018). Runaway feedback loops in predictive policing. Proceedings of Machine Learning Research, 81, 160–171.↩︎\nThe main inspiration for this lecture. We have read it and discussed it in depth, always wanting to translate it into a course.↩︎",
+    "text": "Footnotes\n\n\nChristian & Griffiths (2016), Conclusion.↩︎\nChristian & Griffiths (2016), Conclusion.↩︎\nChristian & Griffiths (2016), chapters 3, 6, 7, 8, 10 and 11.↩︎\nThe main inspiration for this lecture. We have read it and discussed it in depth, always wanting to translate it into a course.↩︎",
     "crumbs": [
       "06 Kindness",
       "Lecture"
@@ -3767,7 +3533,7 @@
     "href": "general/syllabus.html",
     "title": "Syllabus",
     "section": "",
-    "text": "In our lectures, we mostly refrain from showing you any code. Instead, we will focus on explaining the concepts and how they can be used to solve problems. The tutorials will then show you step-by-step how to implement the concepts in Python.\nWe were rather ambitious in the design of the course in the course module, thus we will not be able to cover all topics there. However, we have chosen the most important topics from our perspective that will lay a good foundation for interested students to continue learning on their own.\n\n\nLecture I\n\nOverview of the course and its objectives\nIntroduction to algorithmic thinking\nOptimal Stopping\nProgramming: First Steps in Python\n\n\n\n\nLecture II\n\nMulti-armed Bandit Problem\nBalancing exploration and exploitation (Laplace’s rule, Bellman, Gittins index)\nProgramming: Lists, loops and simulating slot machines\n\n\n\n\nLecture III\n\nPrinciples of caching and memory management\nLeast Recently Used (LRU) and other caching strategies\nCaching for personal productivity and attention\nProgramming: Implementing an LRU cache with lists, functions and packages\n\n\n\n\nLecture IV\n\nTask scheduling algorithms (Johnson’s rule, EDD, SPT)\nDifferent objectives: deadlines, waiting time, priorities and dependencies\nReal-time scheduling and thrashing\nProgramming: Implementing scheduling algorithms with dictionaries and DataFrames\n\n\n\n\nLecture V\n\nRole of randomness in algorithms\nMonte Carlo methods and their applications in business\nSimulated annealing and the traveling salesman problem\nProgramming: Working with AI coding assistants and Monte Carlo simulation\n\n\n\n\nLecture VI\n\nComputational kindness: algorithms that reduce the burden for others\nFairness and bias in algorithms\nQuick review of key concepts and outlook (Bayes’ rule, overfitting, game theory, networking)\nBrief student presentations\nOpen discussion and Q&A",
+    "text": "In our lectures, we mostly refrain from showing you any code. Instead, we will focus on explaining the concepts and how they can be used to solve problems. The tutorials will then show you step-by-step how to implement the concepts in Python.\nWe were rather ambitious in the design of the course in the course module, thus we will not be able to cover all topics there. However, we have chosen the most important topics from our perspective that will lay a good foundation for interested students to continue learning on their own.\n\n\nLecture I\n\nOverview of the course and its objectives\nIntroduction to algorithmic thinking\nOptimal Stopping\nProgramming: First Steps in Python\n\n\n\n\nLecture II\n\nMulti-armed Bandit Problem\nBalancing exploration and exploitation (Laplace’s rule, Bellman, Gittins index)\nProgramming: Lists, loops and simulating slot machines\n\n\n\n\nLecture III\n\nPrinciples of caching and memory management\nLeast Recently Used (LRU) and other caching strategies\nCaching for personal productivity and attention\nProgramming: Implementing an LRU cache with lists, functions and packages\n\n\n\n\nLecture IV\n\nTask scheduling algorithms (Johnson’s rule, EDD, SPT)\nDifferent objectives: deadlines, waiting time, priorities and dependencies\nReal-time scheduling and thrashing\nProgramming: Implementing scheduling algorithms with dictionaries and DataFrames\n\n\n\n\nLecture V\n\nRole of randomness in algorithms\nMonte Carlo methods and their applications in business\nSimulated annealing and the traveling salesman problem\nProgramming: Working with AI coding assistants and Monte Carlo simulation\n\n\n\n\nLecture VI\n\nQuick review of the five ideas of the course\nComputational kindness: make decisions easy for others\nOutlook: six more ideas in the book\nFinal project presentations",
     "crumbs": [
       "Syllabus"
     ]
@@ -3777,7 +3543,7 @@
     "href": "general/syllabus.html#lectures",
     "title": "Syllabus",
     "section": "",
-    "text": "In our lectures, we mostly refrain from showing you any code. Instead, we will focus on explaining the concepts and how they can be used to solve problems. The tutorials will then show you step-by-step how to implement the concepts in Python.\nWe were rather ambitious in the design of the course in the course module, thus we will not be able to cover all topics there. However, we have chosen the most important topics from our perspective that will lay a good foundation for interested students to continue learning on their own.\n\n\nLecture I\n\nOverview of the course and its objectives\nIntroduction to algorithmic thinking\nOptimal Stopping\nProgramming: First Steps in Python\n\n\n\n\nLecture II\n\nMulti-armed Bandit Problem\nBalancing exploration and exploitation (Laplace’s rule, Bellman, Gittins index)\nProgramming: Lists, loops and simulating slot machines\n\n\n\n\nLecture III\n\nPrinciples of caching and memory management\nLeast Recently Used (LRU) and other caching strategies\nCaching for personal productivity and attention\nProgramming: Implementing an LRU cache with lists, functions and packages\n\n\n\n\nLecture IV\n\nTask scheduling algorithms (Johnson’s rule, EDD, SPT)\nDifferent objectives: deadlines, waiting time, priorities and dependencies\nReal-time scheduling and thrashing\nProgramming: Implementing scheduling algorithms with dictionaries and DataFrames\n\n\n\n\nLecture V\n\nRole of randomness in algorithms\nMonte Carlo methods and their applications in business\nSimulated annealing and the traveling salesman problem\nProgramming: Working with AI coding assistants and Monte Carlo simulation\n\n\n\n\nLecture VI\n\nComputational kindness: algorithms that reduce the burden for others\nFairness and bias in algorithms\nQuick review of key concepts and outlook (Bayes’ rule, overfitting, game theory, networking)\nBrief student presentations\nOpen discussion and Q&A",
+    "text": "In our lectures, we mostly refrain from showing you any code. Instead, we will focus on explaining the concepts and how they can be used to solve problems. The tutorials will then show you step-by-step how to implement the concepts in Python.\nWe were rather ambitious in the design of the course in the course module, thus we will not be able to cover all topics there. However, we have chosen the most important topics from our perspective that will lay a good foundation for interested students to continue learning on their own.\n\n\nLecture I\n\nOverview of the course and its objectives\nIntroduction to algorithmic thinking\nOptimal Stopping\nProgramming: First Steps in Python\n\n\n\n\nLecture II\n\nMulti-armed Bandit Problem\nBalancing exploration and exploitation (Laplace’s rule, Bellman, Gittins index)\nProgramming: Lists, loops and simulating slot machines\n\n\n\n\nLecture III\n\nPrinciples of caching and memory management\nLeast Recently Used (LRU) and other caching strategies\nCaching for personal productivity and attention\nProgramming: Implementing an LRU cache with lists, functions and packages\n\n\n\n\nLecture IV\n\nTask scheduling algorithms (Johnson’s rule, EDD, SPT)\nDifferent objectives: deadlines, waiting time, priorities and dependencies\nReal-time scheduling and thrashing\nProgramming: Implementing scheduling algorithms with dictionaries and DataFrames\n\n\n\n\nLecture V\n\nRole of randomness in algorithms\nMonte Carlo methods and their applications in business\nSimulated annealing and the traveling salesman problem\nProgramming: Working with AI coding assistants and Monte Carlo simulation\n\n\n\n\nLecture VI\n\nQuick review of the five ideas of the course\nComputational kindness: make decisions easy for others\nOutlook: six more ideas in the book\nFinal project presentations",
     "crumbs": [
       "Syllabus"
     ]

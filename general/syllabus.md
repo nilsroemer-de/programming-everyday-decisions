@@ -61,8 +61,7 @@ We were rather ambitious in the design of the course in the course module, thus 
 
 <span class="entry-meta">Lecture VI</span>
 
-- Computational kindness: algorithms that reduce the burden for others
-- Fairness and bias in algorithms
-- Quick review of key concepts and outlook (Bayes' rule, overfitting, game theory, networking)
-- Brief student presentations
-- Open discussion and Q&A
+- Quick review of the five ideas of the course
+- Computational kindness: make decisions easy for others
+- Outlook: six more ideas in the book
+- Final project presentations
